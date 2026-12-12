@@ -1,0 +1,6 @@
+VINARIUM 1.0 — prima versione funzionante, non collaudata su iPhone.
+1. Estrai lo ZIP sul PC. Per prova locale, apri un terminale nella cartella e avvia python -m http.server 8000, poi visita http://localhost:8000. 
+2. Per iPhone: crea un account gratuito GitHub, un repository pubblico vinarium, carica i file della cartella (non lo ZIP), poi Settings > Pages > Deploy from a branch > main / root > Save. Apri l'indirizzo HTTPS mostrato da Pages in Safari, poi Condividi > Aggiungi alla schermata Home. Non caricare mai backup personali sul repository pubblico.
+3. Inserisci un vino di prova, consuma una bottiglia e registra una degustazione esterna. Esporta il backup dalla sezione Dati. Verifica anche l'apertura offline dopo il primo caricamento online.
+4. I dati sono locali per dispositivo/browser; non sono sincronizzati. Conserva backup JSON periodici. CSV contiene le schede vino, non le recensioni o foto.
+Limiti: catalogo iniziale parziale, mappe sostituite da riepiloghi geografici e griglia regionale; OCR e scansione automatica barcode non implementati; codice manuale. Scaffali assegnano un lotto intero a una cella. Nessun servizio esterno obbligatorio per l'uso. Fonti di consultazione: https://www.federdoc.com/vini-a-d-o/ e https://www.quattrocalici.it/ricerca/denominazioni-vino/ .
